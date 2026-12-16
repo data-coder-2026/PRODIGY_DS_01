@@ -102,7 +102,7 @@ The following analysis and visualizations were completed:
 
 Prodigy_Infotech_Task_01_COVID19_Visualization.ipynb – Jupyter Notebook containing Python code, analysis, and visualizations.
 
-COVID-19 dataset CSV file – Dataset used for the analysis.
+covid_data.csv dataset CSV file – Dataset used for the analysis.
 
 ### 8. Google Colab Notebook
 
